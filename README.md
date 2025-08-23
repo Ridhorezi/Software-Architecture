@@ -62,6 +62,7 @@ This project provides a comprehensive demonstration of core software architectur
 
 ## 📁 Project Structure
 
+```bash
 architecture/
 ├── oop/ # OOP Concepts
 │ ├── OopImplementation.java
@@ -91,6 +92,7 @@ architecture/
 │ └── ConcurrencyParallelismTest.java
 │
 └── README.md
+```
 
 ---
 
